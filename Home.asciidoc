@@ -6,17 +6,19 @@ Celem aplikacji jest stworzenie tranformatora tekstu, który formatuje tekst wed
 - *upper* = zamiana tekstu na wielkie litery
 - *lower* = zamiana tekstu na małe litery
 - *capitalize* = zamiana pierwszej litery na wielką
-- *abbreviate* = zamiana na skrócone formy (na przykład --> np. , między innymi --> m.in.)
+- *abbreviate* = zamiana na skrócone formy (na przykład -> np. , między innymi -> m.in.)
 - *inverse* = odwrócenie ciągu znaków z zachowaniem wielkości znaków na konkretnych pozycjach
-- *removeduplicates* = usunięcie omyłkowo wpisanych zdublowanych słów (Ala ma ma kota. --> Ala ma kota.)
+- *removeduplicates* = usunięcie omyłkowo wpisanych zdublowanych słów (Ala ma ma kota. -> Ala ma kota.)
 - *latex* = dodanie składni TeX
-- *numbertotext* = zamiana liczby całkowitej na jej formę tekstową (4 --> cztery, 20 --> dwadzieścia). Zakres od 0 do 100.
+- *numbertotext* = zamiana liczby całkowitej na jej formę tekstową (4 -> cztery, 20 -> dwadzieścia). Zakres od 0 do 100.
 
 ### Jak wykonać zapytanie?
 Możliwe są dwa typy zapytań: klasyczne oraz sformatowane w JSON.
 
 #### Klasyczne
+```
 IP_serwera:8080/classic/tekst?transforms=opcje_formatowania_po_przecinku
+```
 
 #### JSON
 Wysyłamy zapytanie HTTP POST.
