@@ -1,0 +1,25 @@
+## Witaj w wiki projektu TextTransformer!
+
+### Jak działa aplikacja?
+Celem aplikacji jest stworzenie tranformatora tekstu, który formatuje tekst według preferencji użytkownika. Może on wybrać jedną lub wiele opcji podanych w poniższej liście.
+
+- *upper* = zamiana tekstu na wielkie litery
+- *lower* = zamiana tekstu na małe litery
+- *capitalize* = zamiana pierwszej litery na wielką
+- *abbreviate* = zamiana na skrócone formy (na przykład --> np. , między innymi --> m.in.)
+- *inverse* = odwrócenie ciągu znaków z zachowaniem wielkości znaków na konkretnych pozycjach
+- *removeduplicates* = usunięcie omyłkowo wpisanych zdublowanych słów (Ala ma ma kota. --> Ala ma kota.)
+- *latex* = dodanie składni TeX
+- *numbertotext* = zamiana liczby całkowitej na jej formę tekstową (4 --> cztery, 20 --> dwadzieścia). Zakres od 0 do 100.
+
+### Jak wykonać zapytanie?
+Możliwe są dwa typy zapytań: klasyczne oraz sformatowane w JSON.
+
+#### Klasyczne
+IP_serwera:8080/classic/tekst?transforms=opcje_formatowania_po_przecinku
+
+#### JSON
+Wysyłamy zapytanie HTTP POST.
+```
+curl -X POST http://192.168.1.8:8080/formated/transform -H "Content-Type: application/json" -d '{"text": "example text", "transforms": ["upper", "inverse"]}'
+```
