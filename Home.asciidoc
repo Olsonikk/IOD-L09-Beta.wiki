@@ -1,5 +1,9 @@
 ## Witaj w wiki projektu TextTransformer!
 
+### Proces budowania aplikacji
+Aplikacja oraz Javadoc budowane są w sposób automatyczny. Powstaje plik .jar w katalogu /target oraz Javadoc w katalogu /site/apidocs Otwieramy go klikając dwukrotnie na index.html.
+Aby jednak zainicjować proces automatycznej budowy, która jest wykonywana za pomocą programu Apache Maven, należy wywołać komendę *mvn clean package* (lub mvn clean install). Clean jest przydatne, by usunąć pliki z wcześniejszych procesów budowania.
+
 ### Jak działa aplikacja?
 Celem aplikacji jest stworzenie tranformatora tekstu, który formatuje tekst według preferencji użytkownika. Może on wybrać jedną lub wiele opcji podanych w poniższej liście.
 
